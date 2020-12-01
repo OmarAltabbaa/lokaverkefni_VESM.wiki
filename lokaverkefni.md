@@ -20,7 +20,15 @@
 
 ![mynd](https://github.com/OmarAltabbaa/lokaverkefni_VESM/blob/main/lcd.jpeg)
 
+## ultrasonic sonar koði og mynd
 
+### koði
+
+[koði](https://github.com/OmarAltabbaa/lokaverkefni_VESM/blob/main/ultra.py)
+
+### mynd
+
+![mynd](https://github.com/OmarAltabbaa/lokaverkefni_VESM/blob/main/ultrapng.png)
 
 
 
