@@ -30,7 +30,15 @@
 
 ![mynd](https://github.com/OmarAltabbaa/lokaverkefni_VESM/blob/main/ultrapng.png)
 
+## heta mæli og lcd skján
 
+### koði
+
+[koði](https://github.com/OmarAltabbaa/lokaverkefni_VESM/blob/main/heta.og.lcd.ino)
+
+### mynd
+
+![mynd](https://github.com/OmarAltabbaa/lokaverkefni_VESM/blob/main/heta.og.lcd.jpeg) 
 
 ## arduino tangast
 
