@@ -51,3 +51,14 @@
 ### mynd
 
 ![mynd](https://github.com/OmarAltabbaa/lokaverkefni_VESM/blob/main/raspi.jpg)
+
+
+# kóðan fyrir allt verkefni 
+
+## python koði
+
+### [python koði](https://github.com/OmarAltabbaa/lokaverkefni_VESM/blob/main/raspi.py)
+
+## arduino koði 
+
+### [arduion koði](https://github.com/OmarAltabbaa/lokaverkefni_VESM/blob/main/ardu.ino)
