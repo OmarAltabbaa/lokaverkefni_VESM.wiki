@@ -62,3 +62,14 @@
 ## arduino koði 
 
 ### [arduion koði](https://github.com/OmarAltabbaa/lokaverkefni_VESM/blob/main/ardu.ino)
+
+
+## 3d design
+
+### [3d](https://github.com/OmarAltabbaa/lokaverkefni_VESM/blob/main/ras.stl)
+
+### [3d](https://github.com/OmarAltabbaa/lokaverkefni_VESM/blob/main/ard%20(1).stl)
+
+# myndbond 
+
+## [myndband](https://youtu.be/vsVLk9BZid0)
