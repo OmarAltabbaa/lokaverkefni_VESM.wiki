@@ -66,6 +66,8 @@
 
 ## 3d design
 
+### ![mynd](https://github.com/OmarAltabbaa/lokaverkefni_VESM/blob/main/3d.jpg)
+
 ### [3d](https://github.com/OmarAltabbaa/lokaverkefni_VESM/blob/main/ras.stl)
 
 ### [3d](https://github.com/OmarAltabbaa/lokaverkefni_VESM/blob/main/ard%20(1).stl)
